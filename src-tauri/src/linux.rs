@@ -21,7 +21,7 @@ pub fn setup_webview(window: &WebviewWindow, devtools: bool) {
         });
         if !devtools {
             // No browser context menu (Reload, Back...) that would throw away edits.
-            view.connect_context_menu(|_, _, _| true);
+            view.connect_context_menu(|_, _, _, _| true);
         }
     });
 }
