@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-fl-ipc"
+description = "Enables the fl_ipc command without any pre-configured scope."
+commands.allow = ["fl_ipc"]
+
+[[permission]]
+identifier = "deny-fl-ipc"
+description = "Denies the fl_ipc command without any pre-configured scope."
+commands.deny = ["fl_ipc"]

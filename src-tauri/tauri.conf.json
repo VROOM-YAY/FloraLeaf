@@ -1,0 +1,64 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FloraLeaf",
+  "version": "../package.json",
+  "identifier": "app.floraleaf.editor",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [],
+    "withGlobalTauri": false,
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb",
+      "rpm",
+      "dmg"
+    ],
+    "publisher": "FloraLeaf",
+    "copyright": "FloraLeaf",
+    "category": "Video",
+    "shortDescription": "FloraLeaf video editor",
+    "longDescription": "FloraLeaf is an offline video editor: no accounts, no telemetry, no network calls.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "fileAssociations": [
+      {
+        "ext": [
+          "flproj"
+        ],
+        "name": "FloraLeaf Project",
+        "description": "FloraLeaf Project",
+        "role": "Editor",
+        "mimeType": "application/x-floraleaf-project"
+      }
+    ],
+    "linux": {
+      "deb": {
+        "files": {
+          "/usr/lib/floraleaf/webkit-check.sh": "linux/webkit-check.sh"
+        },
+        "desktopTemplate": "linux/floraleaf.desktop"
+      },
+      "rpm": {
+        "files": {
+          "/usr/lib/floraleaf/webkit-check.sh": "linux/webkit-check.sh"
+        },
+        "desktopTemplate": "linux/floraleaf.desktop"
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSCameraUsageDescription</key>
+  <string>FloraLeaf records from your camera only when you start a camera recording.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>FloraLeaf records from your microphone only when you start a voice-over or recording.</string>
+</dict>
+</plist>

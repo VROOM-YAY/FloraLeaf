@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "dev-server",
+  "description": "Only used with FLORALEAF_DEV_URL: lets the vite dev server page reach the host.",
+  "windows": ["main"],
+  "remote": { "urls": ["http://localhost:5183/*", "http://localhost:5183"] },
+  "permissions": ["allow-fl-ipc"]
+}

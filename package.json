@@ -1,0 +1,39 @@
+{
+  "name": "floraleaf",
+  "productName": "FloraLeaf",
+  "version": "1.1.0",
+  "description": "FloraLeaf",
+  "author": "FloraLeaf",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "host": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-host.ps1",
+    "setup-ui": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-setup-ui.ps1",
+    "start": "vite build && npm run host && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run-app.ps1",
+    "start:dev": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run-app.ps1 -Dev",
+    "smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run-app.ps1 -Smoke",
+    "installer": "vite build && npm run host && npm run setup-ui && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1",
+    "dist": "vite build && npm run host && npm run setup-ui && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1",
+    "tauri": "tauri",
+    "dist:linux": "vite build && tauri build --bundles deb,rpm",
+    "dist:mac": "vite build && tauri build --bundles dmg --target universal-apple-darwin"
+  },
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "^1.2.2",
+    "@shiguredo/rnnoise-wasm": "^2025.1.5",
+    "@tauri-apps/cli": "^2.12.4",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "mp4-muxer": "^5.2.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^8.3.6",
+    "webm-muxer": "^5.1.4"
+  }
+}

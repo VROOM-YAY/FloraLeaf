@@ -1,0 +1,42 @@
+FloraLeaf
+A video editor and motion graphics maker.
+No account, no login, no watermark. Your projects and media stay on this computer.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons
+to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+-------------------------------------------------------------------------------------------
+Third-party components included in FloraLeaf
+-------------------------------------------------------------------------------------------
+
+Electron (MIT) and Chromium (BSD-style and others). The full Chromium licence list is in
+LICENSES.chromium.html in the installation folder.
+
+React and React DOM (MIT).
+mp4-muxer and webm-muxer (MIT).
+MediaPipe Tasks Vision, with the selfie segmenter and short-range face detector models
+(Apache License 2.0).
+@shiguredo/rnnoise-wasm, a WebAssembly build of RNNoise for voice clean-up (Apache License 2.0).
+Bundled fonts: SIL Open Font License 1.1 or Apache License 2.0, as listed with each font.
+
+Fonts and stickers you import are copied into FloraLeaf's data folder on this computer and
+stay under their own licences. Effects, transitions, filters, stickers, templates, motion
+graphics and sounds that ship with FloraLeaf were written for FloraLeaf.
+
+FloraLeaf is independent software. It is not affiliated with, endorsed by, or connected to
+CapCut, ByteDance, Wondershare, Filmora, Cavalry or Scene Group.
