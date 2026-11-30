@@ -169,3 +169,7 @@ Suites include `verify-ui`, `verify-tools`, `e2e`, `ui`, `verify-motion`, `verif
 
 Bundled fonts are SIL Open Font License or Apache 2.0 (licences in `public/fonts`). FloraLeaf is an
 independent project and is not affiliated with any commercial editor.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
